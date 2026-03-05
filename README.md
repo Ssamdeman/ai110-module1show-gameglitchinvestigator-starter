@@ -25,13 +25,18 @@ It wrote the code, ran away, and now the game is unplayable.
 
 ## 📝 Document Your Experience
 
-- [ ] Describe the game's purpose.
+- [x] Describe the game's purpose.
+   - guess the secret number with clues of high or low
 - [ ] Detail which bugs you found.
+   - The issue was the wrong high/low indicator
 - [ ] Explain what fixes you applied.
+   -  the issue was the giving hit was fliped where lower means hight and vice versa. so I fliped and not it's working
+   
 
 ## 📸 Demo
 
-- [ ] [Insert a screenshot of your fixed, winning game here]
+- [x] [Insert a screenshot of your fixed, winning game here]
+![alt text](image.png)
 
 ## 🚀 Stretch Features
 
